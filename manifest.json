@@ -2,7 +2,16 @@
   "manifest_version": 2,
   "name": "YouTube Ad Video Skipper",
   "version": "1.0.0",
-  "description": "Skips detected YouTube ad videos by seeking close to their end.",
+  "description": "Skips detected YouTube ad videos by skipping close to their end.",
+  "browser_specific_settings": {
+    "gecko": {
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
   "content_scripts": [
     {
       "matches": [
@@ -10,7 +19,9 @@
         "*://youtube.com/*",
         "*://m.youtube.com/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ]

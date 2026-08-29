@@ -19,7 +19,7 @@ innerhalb der YouTube-Single-Page-App.
 if (document.querySelector('div[id^="ad-simple-attributed"]')) {
     document.querySelector('video').muted = true;
     document.querySelector('video').playbackRate = 16.0;
-    document.querySelector('video').currentTime = document.querySelector('video').duration - 1; 
+    document.querySelector('video').currentTime = document.querySelector('video').duration; 
     document.querySelector('video').playbackRate = 1.0;
     document.querySelector('video').muted = false;
 }

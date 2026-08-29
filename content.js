@@ -24,11 +24,13 @@
         }
 
         // Mute, Faster, Skip video, unmute, Log-Message
+        video.style.filter = 'brightness(0)';
         video.muted = true;
         video.playbackRate = 16.0;
-        video.currentTime = Math.max(0, video.duration - 0.1);
+        video.currentTime = Math.max(0, video.duration);
         video.playbackRate = 1.0;
         video.muted = false;
+        video.style.filter = 'brightness(1)';
         console.info("Skip-video-extension skipped an AD.")
     }
 
